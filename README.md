@@ -1,6 +1,6 @@
 # agflow
 
-Portable development-workflow skills for Claude Code, Codex and OpenCode: three
+Portable development-workflow skills for Claude Code, Codex and OpenCode: two
 core Markdown skills, an optional set of GitLab merge-request skills and a short
 block of global instructions. There is no installer; your harness reads this
 repository and installs or updates the files itself.
@@ -31,7 +31,7 @@ Open the existing checkout and ask:
 | Path | Contents |
 | --- | --- |
 | [skills/development-workflow](skills/development-workflow/SKILL.md) | Task isolation, short vs full route, scope, persisting agreements where the project keeps them, lasting rules, review selection and revust flags |
-| [skills/orchestration](skills/orchestration/SKILL.md) | Assignments, supervision, parallel writers, Guild commands |
+| [skills/engineering-quality](skills/engineering-quality/SKILL.md) | Building, real-behavior checks per surface, failure classification, reporting |
 | [skills/engineering-quality](skills/engineering-quality/SKILL.md) | Building, real-behavior checks per surface, failure classification, reporting |
 | [skills/review-mr](skills/review-mr/SKILL.md) | Optional `gitlab` set: reviewing someone else's MR, comment drafts, inline anchors, re-review |
 | [skills/fix-review](skills/fix-review/SKILL.md) | Optional `gitlab` set: verifying review threads on your MR, verdicts, reply drafts |

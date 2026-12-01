@@ -12,7 +12,7 @@ reuse a task branch in a separate worktree. Give each independent task (for
 example, each tracker issue) its own worktree. Read-only investigation may use
 the main checkout.
 
-The work in that worktree is done by one of two executors (see orchestration):
+The work in that worktree is done by one of two executors:
 
 - **Harness subagent** for a bounded task in the current project whose
   decisions are already made: no questions to the user along the way, one pass,
