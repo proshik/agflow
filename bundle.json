@@ -6,6 +6,9 @@
     "engineering-quality"
   ],
   "optional": {
+    "orchestration": [
+      "orchestration"
+    ],
     "gitlab": [
       "review-mr",
       "fix-review",

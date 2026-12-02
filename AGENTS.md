@@ -1,9 +1,9 @@
 # agflow
 
-This repository distributes three core skills (development-workflow,
-orchestration, engineering-quality), an optional `gitlab` set (review-mr,
-fix-review, fix-conflicts, merge-retro) and a short global instruction block. It
-is a distribution repository, not an executable tool or service.
+This repository distributes two core skills (development-workflow,
+engineering-quality), optional `orchestration` and `gitlab` sets, and a short
+global instruction block. The `gitlab` set includes review-mr, fix-review,
+fix-conflicts and merge-retro. This is a distribution repository.
 
 ## Working here
 
