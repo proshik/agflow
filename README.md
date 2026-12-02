@@ -1,8 +1,8 @@
 # agflow
 
 Portable development-workflow skills for Claude Code, Codex and OpenCode: two
-core Markdown skills, an optional set of GitLab merge-request skills and a short
-block of global instructions. There is no installer; your harness reads this
+core Markdown skills, optional sets for orchestration and GitLab merge requests,
+and a short block of global instructions. There is no installer; your harness reads this
 repository and installs or updates the files itself.
 
 ## Install
@@ -13,8 +13,9 @@ Clone the repository, open your harness in it and ask:
 > this machine. Show the planned changes first, preserve local rules, make
 > backups, and verify the installed files and skill discovery without model calls.
 
-Add "Include the optional gitlab set." to install the GitLab merge-request
-skills as well; without it only the core skills are installed.
+Add "Include the optional orchestration set." for work across multiple sessions
+or subagents. Add "Include the optional gitlab set." for GitLab merge requests.
+A fresh install defaults to the core skills.
 
 ## Update
 
@@ -32,7 +33,7 @@ Open the existing checkout and ask:
 | --- | --- |
 | [skills/development-workflow](skills/development-workflow/SKILL.md) | Task isolation, short vs full route, scope, persisting agreements where the project keeps them, lasting rules, review selection and revust flags |
 | [skills/engineering-quality](skills/engineering-quality/SKILL.md) | Building, real-behavior checks per surface, failure classification, reporting |
-| [skills/engineering-quality](skills/engineering-quality/SKILL.md) | Building, real-behavior checks per surface, failure classification, reporting |
+| [skills/orchestration](skills/orchestration/SKILL.md) | Optional `orchestration` set for assignments, supervision and integration across sessions |
 | [skills/review-mr](skills/review-mr/SKILL.md) | Optional `gitlab` set: reviewing someone else's MR, comment drafts, inline anchors, re-review |
 | [skills/fix-review](skills/fix-review/SKILL.md) | Optional `gitlab` set: verifying review threads on your MR, verdicts, reply drafts |
 | [skills/fix-conflicts](skills/fix-conflicts/SKILL.md) | Optional `gitlab` set: merging the actual target into your MR, checks against both parents |
